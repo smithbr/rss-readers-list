@@ -31,6 +31,7 @@ This is a place to track the ever-growing list of Reader replacement apps that h
 | [IFTTT](https://ifttt.com) | Free                                                                            | x |   |   |   |   |   |   |
 | [Liferea](http://lzone.de/liferea) | Free                                                                    |   |   |   | x |   |   |   |
 | [NetNewsWire](http://netnewswireapp.com) | Free                                                              |   | x |   |   |   |   |   |
+| [Newsara](https://newsara.app) | Free / $17.99/yr                                                        | x |   |   |   |   |   |   |
 | [Newsbeuter](http://www.newsbeuter.org) | Free                                                               |   |   |   | x |   |   |   |
 | [NewsBlur](https://www.newsblur.com) | Free                                                                  | x |   |   |   | [x](https://play.google.com/store/apps/details?id=com.newsblur&hl=en_GB) | [x](https://itunes.apple.com/gb/app/newsblur/id463981119?mt=8) | [x](https://itunes.apple.com/gb/app/newsblur/id463981119?mt=8) |
 | [Newsify](http://newsify.co) | Free                                                                          | x |   |   |   |   |   |   |

@@ -28,6 +28,7 @@ This is a place to track the ever-growing list of Reader replacement apps that h
 | [Grr](https://github.com/melllvar/grr) | Free                                                                |   |   |   | x |   |   |   |
 | [Gwene (nntp)](http://gwene.org/) | Free                                                                     | x |   |   |   |   |   |   |
 | [InoReader](http://www.inoreader.com/) | Free                                                                | x |   |   |   |   |   |   |
+| [IntelCue RSS Reader](https://www.intelcue.ai/tools/rss-reader) | Free                                       | x |   |   |   |   |   |   |
 | [IFTTT](https://ifttt.com) | Free                                                                            | x |   |   |   |   |   |   |
 | [Liferea](http://lzone.de/liferea) | Free                                                                    |   |   |   | x |   |   |   |
 | [NetNewsWire](http://netnewswireapp.com) | Free                                                              |   | x |   |   |   |   |   |
